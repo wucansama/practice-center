@@ -1,0 +1,29 @@
+# 依赖与构建产物
+node_modules/
+frontend/dist/
+
+# 运行期文件
+backend/logs/
+backend/uploads/*
+!backend/uploads/sample-attachment.zip
+.run/
+*.log
+*.pid
+
+# 本地数据库（便携版 MySQL 装在本机 %LOCALAPPDATA%，不进入仓库）
+mysql/
+data/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# 环境变量
+.env
+.env.local
+
+# 本机真实配置（含密码），不得提交
+config.local.js

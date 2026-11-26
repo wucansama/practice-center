@@ -1,0 +1,112 @@
+/* =============================================================================
+   实践中心 · 设计令牌（Design Tokens）
+   推翻重制版视觉语言：深海墨绿 + 珊瑚青，理性数据感 + 克制的呼吸感
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* 品牌色 */
+  --pc-accent: #12b8a6;
+  --pc-accent-strong: #0b8f86;
+  --pc-accent-deep: #076b66;
+  --pc-accent-soft: #e4f8f4;
+  --pc-accent-ghost: rgba(18, 184, 166, 0.12);
+  --pc-gold: #f0a93a;
+  --pc-gold-soft: #fdf3e0;
+  --pc-blue: #3b82f6;
+  --pc-blue-soft: #eaf1fe;
+  --pc-violet: #7c6cf5;
+  --pc-violet-soft: #f0edfe;
+  --pc-danger: #e5484d;
+  --pc-danger-soft: #fdeced;
+
+  /* 墨色层级 */
+  --pc-ink-950: #05161f;
+  --pc-ink-900: #0b2431;
+  --pc-ink-800: #103344;
+  --pc-ink-700: #17465c;
+  --pc-ink-600: #215d75;
+
+  /* 文本与描边 */
+  --pc-text: #0f2430;
+  --pc-text-2: #40596a;
+  --pc-muted: #6b8090;
+  --pc-faint: #93a6b3;
+  --pc-line: #e1eaf0;
+  --pc-line-soft: #edf3f7;
+
+  /* 背景 */
+  --pc-bg: #f2f7f9;
+  --pc-bg-deep: #e9f1f4;
+  --pc-card: #ffffff;
+  --pc-card-sub: #f8fbfc;
+
+  /* 圆角 */
+  --pc-radius-xs: 6px;
+  --pc-radius-sm: 9px;
+  --pc-radius: 13px;
+  --pc-radius-lg: 20px;
+  --pc-radius-pill: 999px;
+
+  /* 阴影 */
+  --pc-shadow-xs: 0 1px 2px rgba(11, 36, 49, 0.05);
+  --pc-shadow-sm: 0 2px 6px rgba(11, 36, 49, 0.05), 0 1px 2px rgba(11, 36, 49, 0.04);
+  --pc-shadow: 0 12px 28px -18px rgba(11, 36, 49, 0.28), 0 2px 6px rgba(11, 36, 49, 0.04);
+  --pc-shadow-lg: 0 32px 64px -32px rgba(5, 22, 31, 0.42), 0 8px 20px -12px rgba(11, 36, 49, 0.18);
+  --pc-ring: 0 0 0 3px rgba(18, 184, 166, 0.18);
+
+  /* 布局 */
+  --pc-sidebar-w: 250px;
+  --pc-sidebar-w-collapsed: 78px;
+  --pc-topbar-h: 70px;
+  --pc-page-max: 1560px;
+  --pc-gap: 20px;
+
+  /* 字体 */
+  --pc-font: 'Inter', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+  --pc-font-mono: 'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace;
+
+  /* 图表配色（与品牌一致，按顺序使用） */
+  --pc-c1: #12b8a6;
+  --pc-c2: #3b82f6;
+  --pc-c3: #f0a93a;
+  --pc-c4: #7c6cf5;
+  --pc-c5: #ef7c8e;
+  --pc-c6: #35b0d6;
+  --pc-c7: #8fbf4d;
+
+  /* ---------------- Element Plus 主题重写 ---------------- */
+  --el-color-primary: #12b8a6;
+  --el-color-primary-light-3: #4ecbbd;
+  --el-color-primary-light-5: #86dad0;
+  --el-color-primary-light-7: #b9e9e2;
+  --el-color-primary-light-8: #d1f0eb;
+  --el-color-primary-light-9: #e4f8f4;
+  --el-color-primary-dark-2: #0b8f86;
+  --el-color-success: #12b8a6;
+  --el-color-warning: #f0a93a;
+  --el-color-danger: #e5484d;
+  --el-color-error: #e5484d;
+  --el-color-info: #6b8090;
+  --el-text-color-primary: #0f2430;
+  --el-text-color-regular: #40596a;
+  --el-text-color-secondary: #6b8090;
+  --el-text-color-placeholder: #9fb2be;
+  --el-border-color: #e1eaf0;
+  --el-border-color-light: #e8f0f4;
+  --el-border-color-lighter: #eef4f7;
+  --el-fill-color-blank: #ffffff;
+  --el-fill-color-light: #f5fafb;
+  --el-fill-color-lighter: #f8fbfc;
+  --el-bg-color: #ffffff;
+  --el-bg-color-page: #f2f7f9;
+  --el-border-radius-base: 9px;
+  --el-border-radius-small: 7px;
+  --el-font-family: var(--pc-font);
+  --el-font-size-base: 14px;
+  --el-box-shadow-light: var(--pc-shadow-sm);
+  --el-box-shadow: var(--pc-shadow);
+  --el-mask-color: rgba(6, 24, 33, 0.55);
+  --el-disabled-bg-color: #f4f7f9;
+}
